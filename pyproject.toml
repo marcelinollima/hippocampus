@@ -24,7 +24,7 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-  "mcp>=2.2,<3",
+  "mcp>=2.3.0,<3",
   "fastembed>=0.8,<1",
   "numpy>=1.26",
   "starlette>=0.40",
