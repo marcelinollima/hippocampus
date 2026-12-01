@@ -27,7 +27,7 @@ dependencies = [
   "mcp>=2.2,<3",
   "fastembed>=0.8,<1",
   "numpy>=1.26",
-  "starlette>=0.40",
+  "starlette>=1.7.0",
   "uvicorn>=0.30",
 ]
 
